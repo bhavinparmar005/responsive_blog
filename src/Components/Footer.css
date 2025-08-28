@@ -1,0 +1,179 @@
+@font-face {
+  font-family: franklin-book;
+  src: url("/Font/fonnts.com-FranklinGothic_URW_Book.otf");
+}
+
+
+
+.mian_copiright {
+  width: 100dvw;
+  height: 20px;
+  display: flex;
+  justify-content: space-between;
+  /* border: 1px solid red; */
+}
+
+footer {
+  width: 100%;
+  height: 68px;
+  background-color: #161616;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 24px;
+}
+.copiright {
+  width: 430px;
+  height: 20px;
+  /* border: 1px solid wheat; */
+  color: #ffffff;
+}
+.copiright > p {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: franklin-book;
+}
+.policy_main {
+  width: 240px;
+  height: 20px;
+  /* border: 1px solid wheat; */
+  color: #828282;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.policy_main > p {
+  display: inline;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: franklin-book;
+  font-weight: 400;
+  line-height: 16px;
+}
+/* 
+@media (max-width: 1439px) {
+  .warapper {
+    width: auto;
+  }
+}
+
+@media (max-width: 1200px) {
+  .mian_copiright {
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 800px;
+  }
+}
+
+@media (width< 800px) {
+  .mian_copiright {
+    padding-left: 20px;
+    padding-right: 20px;
+    width: auto;
+    flex-direction: column;
+    
+    height: auto;
+  }
+  .warapper {
+    width: auto;
+  }
+  footer{
+    width: 100%;
+  }
+
+  .copiright{
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (width< 471px) {
+.copiright{
+  width: auto;
+  height: auto;
+}
+.copiright p {
+  font-size: 14px;
+}
+.policy_main {
+  height: auto;
+}
+.policy_main > p {
+  
+  font-size: 14px;
+  
+}
+.mian_copiright{
+  height: auto;
+}
+footer {
+  height: auto;
+}
+} */
+
+
+@media (max-width : 1280px) {
+
+  footer {
+    padding: 0px 3.125%;
+  } 
+  
+  .copiright {
+    width: auto;
+  }
+
+}
+
+@media (max-width : 920px) {
+  
+  footer {
+    padding: 0px 4.1304347826%;
+  }
+
+}
+
+@media (max-width : 768px) {
+
+  footer {
+    height: 64px;
+    padding: 10px 20px;
+  }  
+
+  .copiright,
+  .policy_main {
+    height: auto;
+  }
+
+  .copiright > p {
+    line-height: 24px;
+  }
+
+}
+
+@media (max-width : 656px) {
+  
+  footer {
+    height: auto;
+    padding: 8px 0px;
+  }
+
+  .mian_copiright {
+    height: auto;
+    gap: 6px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mian_copiright p {
+    text-align: center;
+  }
+
+  .policy_main {
+    flex-direction: column-reverse;
+  }
+
+  .policy_main > p:nth-child(2) {
+    margin-bottom: 8px;
+  }
+
+}
